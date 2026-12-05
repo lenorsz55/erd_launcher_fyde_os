@@ -30,13 +30,13 @@ jobs:
           java-version: '17'
           cache: 'gradle'
 
-      - name: Install required SDK components
+      - name: Accept Android SDK licenses and install platform-tools
         run: |
           set -e
           SDKMANAGER=$(find "$ANDROID_HOME/cmdline-tools" -name "sdkmanager" -type f | head -n 1)
           echo "Using sdkmanager: $SDKMANAGER"
-          yes | "$SDKMANAGER" --sdk_root="$ANDROID_HOME" --licenses >/dev/null || true
-          "$SDKMANAGER" --sdk_root="$ANDROID_HOME" "platform-tools" "platforms;android-34" "build-tools;34.0.3"
+          (yes || true) | "$SDKMANAGER" --sdk_root="$ANDROID_HOME" --licenses >/dev/null
+          "$SDKMANAGER" --sdk_root="$ANDROID_HOME" "platform-tools" "platforms;android-34"
 
       - name: Grant execute permission for gradlew
         run: chmod +x ./gradlew
