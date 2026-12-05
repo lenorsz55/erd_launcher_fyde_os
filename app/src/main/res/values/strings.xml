@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ERD Launcher</string>
+    <string name="brand_name">ERD Technology</string>
+    <string name="brand_version">v1.0 • FydeOS Edition</string>
+    <string name="brand_slogan">Hızlı • Güvenli • Özgür</string>
+
+    <!-- Stage 1 Foundation & Architecture Strings -->
+    <string name="stage1_badge">AŞAMA 1 TAMAMLANDI • ONAY BEKLİYOR</string>
+    <string name="stage1_title">ERD Launcher Mimarisi Hazır</string>
+    <string name="stage1_subtitle">FydeOS + ChromeOS estetiğiyle tasarlanan modüler Android Home Launcher altyapısı kuruldu.</string>
+    <string name="action_open_home_settings">Varsayılan Launcher Ayarını Aç</string>
+    <string name="action_system_settings">Sistem Ayarları</string>
+    <string name="cd_erd_logo">ERD Launcher logosu</string>
+    <string name="cd_status_wifi">Wi-Fi durumu</string>
+    <string name="cd_status_bluetooth">Bluetooth durumu</string>
+    <string name="cd_status_battery">Pil seviyesi</string>
+
+    <!-- 4 Main Home Regions -->
+    <string name="section_top_bar_title">A) Üst Durum Çubuğu</string>
+    <string name="section_top_bar_desc">ERD logosu, tarih, saat, hava durumu, Wi-Fi, Bluetooth, pil, bildirim ve ayarlar kısayolu.</string>
+    <string name="section_left_nav_title">B) Sol Navigasyon Paneli</string>
+    <string name="section_left_nav_desc">Ana Ekran, Uygulamalar, Favoriler, Son Kullanılanlar, Dosyalar ve Ayarlar menüleri.</string>
+    <string name="section_center_apps_title">C) Orta Uygulama Alanı</string>
+    <string name="section_center_apps_desc">Arama çubuğu, 8 kategori, gerçek uygulama ikonları, favoriler, klasörler ve sayfalar.</string>
+    <string name="section_right_info_title">D) Sağ Bilgi Paneli</string>
+    <string name="section_right_info_desc">Büyük dijital saat, tarih, hava durumu, cihaz modeli, Android sürümü, RAM, depolama, pil ve hızlı ayarlar.</string>
+
+    <!-- Navigation Labels -->
+    <string name="nav_home">Ana Ekran</string>
+    <string name="nav_apps">Uygulamalar</string>
+    <string name="nav_favorites">Favoriler</string>
+    <string name="nav_recent">Son Kullanılanlar</string>
+    <string name="nav_files">Dosyalar</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Category Labels -->
+    <string name="cat_all">Tümü</string>
+    <string name="cat_internet">İnternet</string>
+    <string name="cat_social">Sosyal Medya</string>
+    <string name="cat_office">Ofis</string>
+    <string name="cat_multimedia">Multimedya</string>
+    <string name="cat_games">Oyunlar</string>
+    <string name="cat_system">Sistem</string>
+    <string name="cat_tools">Araçlar</string>
+
+    <!-- Architecture Cards -->
+    <string name="arch_layers_title">Modüler Paket Mimarisi (Clean + MVVM)</string>
+    <string name="arch_manifest_title">AndroidManifest.xml &amp; HOME Yapılandırması</string>
+    <string name="arch_roadmap_title">10 Aşamalı Geliştirme Planı</string>
+    <string name="awaiting_approval_banner">Aşama 1 teknik mimarisi, tema, fontlar, ikon ve manifest altyapısı hazır. Aşama 2 (FydeOS tarzı 4 panelli ana ekran) için onayınız bekleniyor.</string>
+</resources>

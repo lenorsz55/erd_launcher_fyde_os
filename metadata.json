@@ -1,0 +1,6 @@
+{
+  "name": "ERD Launcher",
+  "description": "FydeOS ve ChromeOS tasarım anlayışından ilham alan, Android telefon ve tabletler için modern, hızlı ve güvenli masaüstü launcher uygulaması — ERD Technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
