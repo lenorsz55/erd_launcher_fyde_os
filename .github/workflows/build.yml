@@ -38,6 +38,19 @@ jobs:
           (yes || true) | "$SDKMANAGER" --sdk_root="$ANDROID_HOME" --licenses >/dev/null
           "$SDKMANAGER" --sdk_root="$ANDROID_HOME" "platform-tools" "platforms;android-34" "build-tools;34.0.0"
 
+      - name: Generate debug.keystore if missing
+        run: |
+          set -e
+          mkdir -p "$GITHUB_WORKSPACE/erd_launcher_fyde_os" "$GITHUB_WORKSPACE/app"
+          for ks in "$GITHUB_WORKSPACE/debug.keystore" "$GITHUB_WORKSPACE/app/debug.keystore" "$GITHUB_WORKSPACE/erd_launcher_fyde_os/debug.keystore"; do
+            if [ ! -f "$ks" ]; then
+              keytool -genkeypair -v -keystore "$ks" \
+                -storepass android -alias androiddebugkey -keypass android \
+                -keyalg RSA -keysize 2048 -validity 10000 \
+                -dname "CN=Android Debug,O=Android,C=US"
+            fi
+          done
+
       - name: Grant execute permission for gradlew
         run: chmod +x ./gradlew
 
